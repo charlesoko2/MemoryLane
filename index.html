@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Memory Lane</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="parallax"></div>
+    <div class="container">
+      <header>
+        <h1>Memory Lane for RUBY</h1>
+        <p>A journey through moments that make me think of you.</p>
+      </header>
+      <div class="timeline">
+        <!-- Timeline items added via JavaScript -->
+      </div>
+      <button id="loveButton">Why I Love You</button>
+      <div id="messageBox" class="message-box"></div>
+    </div>
+
+    <!-- Modal for memory details -->
+    <div id="memoryModal" class="modal">
+      <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <img id="modalImage" src="" alt="Memory" />
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <small id="modalDate"></small>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
