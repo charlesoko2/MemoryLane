@@ -4,7 +4,7 @@ const memories = [
     photo: "/images/VFEN6990.JPG", // Replace with actual paths
     title: "Your first stop at Casablanca",
     description: "United kingdom here we come ",
-    date: "June 2024",
+    date: "2023",
   },
 
   {
